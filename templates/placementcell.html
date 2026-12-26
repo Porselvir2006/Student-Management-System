@@ -1,0 +1,23 @@
+{% extends 'dummy_base.html' %}
+
+{% block title %}
+Placement
+{% endblock  %}
+
+{% block content %}
+<h1>Placementcell Page</h1>
+<div class="container text-center bg-dark">
+    {% for d in placementcell %}
+
+  <div class="card text-center mx-3 my-3" style="width: 18rem;display:inline-block">
+      <img src="{{d.student_image.url}}" class="card-img-top" alt="...">
+      <div class="card-body">
+          <h5 class="card-title">{{d.student_name}}</h5>
+          <p class="card-text">{{d.department_name}}</p>
+
+      </div>
+  </div>
+</section>
+    {% endfor %}
+</div>
+{% endblock %}

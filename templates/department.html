@@ -1,0 +1,14 @@
+{% extends 'dummy_base.html' %}
+{% block title %}
+department
+{% endblock %}
+{%block content %}
+<h1 class="text-center">Department Page</h1>
+<hr style="border:5px solid blue; width:100%">
+{% for d in dept %}
+<div class="mx-auto w-50 bg-success text-center text-white p-3 my-3">
+    <h1>{{d.department_name}}</h1>
+    <p>{{d.department_description}}</p>
+</div>
+{% endfor %}
+{% endblock %}
